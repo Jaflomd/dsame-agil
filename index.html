@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#092449" />
+    <meta name="description" content="DSAME Ágil: propuesta para convertir el monitoreo de salud mental en decisiones oportunas, trazables y compartidas." />
+    <meta property="og:title" content="DSAME Ágil — del dato a la acción" />
+    <meta property="og:description" content="Presentación web del piloto de monitoreo para la Dirección de Salud Mental del MINSA." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://jaflomd.github.io/dsame-agil/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="DSAME Ágil — del dato a la acción" />
+    <meta name="twitter:description" content="Monitorear mejor para decidir a tiempo." />
+    <meta name="twitter:image" content="https://jaflomd.github.io/dsame-agil/og.png" />
+    <title>DSAME Ágil — del dato a la acción</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#slide-1">Ir a la presentación</a>
+
+    <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+    <header class="topbar" aria-label="Cabecera de la presentación">
+      <a class="brand" href="#slide-1" aria-label="Volver a la portada">
+        <span class="brand-mark">D</span>
+        <span><strong>DSAME Ágil</strong><small>Management 3.0</small></span>
+      </a>
+      <div class="topbar-actions">
+        <button class="ghost-button" id="overviewButton" type="button" aria-haspopup="dialog">Vista general</button>
+        <button class="ghost-button" id="sourcesButton" type="button" aria-haspopup="dialog">Fuentes</button>
+      </div>
+    </header>
+
+    <main class="deck" id="deck" aria-label="Presentación DSAME Ágil">
+      <section class="slide slide-cover" id="slide-1" data-title="DSAME Ágil" tabindex="-1">
+        <div class="cover-copy">
+          <p class="eyebrow">Trabajo final · Liderazgo ágil y Management 3.0</p>
+          <h1>DSAME <span>Ágil</span></h1>
+          <p class="cover-subtitle">Monitorear mejor para decidir a tiempo.</p>
+          <blockquote>
+            Durante mi rotación observé que no faltaban datos ni compromiso: faltaba un circuito común para convertir la información en decisiones oportunas.
+          </blockquote>
+          <p class="institution">Dirección de Salud Mental (DSAME)<br />Ministerio de Salud del Perú (MINSA)</p>
+        </div>
+        <div class="cover-sequence" aria-label="Secuencia dato, decisión y acción">
+          <span>Dato</span><i aria-hidden="true">↓</i><span>Decisión</span><i aria-hidden="true">↓</i><span>Acción</span>
+          <small>Piloto de 12 semanas<br />Depresión y alcohol</small>
+        </div>
+      </section>
+
+      <section class="slide" id="slide-2" data-title="¿Qué es la DSAME?" tabindex="-1">
+        <div class="slide-heading">
+          <p class="eyebrow">Contexto institucional</p>
+          <h2>Antes de hablar de datos: ¿qué es la DSAME?</h2>
+          <p>La Dirección de Salud Mental es una unidad del Ministerio de Salud. No es un hospital: orienta, monitorea y mejora intervenciones de alcance nacional.</p>
+        </div>
+
+        <div class="institution-map" aria-label="Ubicación institucional de la DSAME">
+          <article class="org-card org-primary"><b>MINSA</b><span>Ministerio de Salud</span></article>
+          <span class="map-arrow" aria-hidden="true">→</span>
+          <article class="org-card"><b>DGIESP</b><span>Intervenciones estratégicas en salud pública</span></article>
+          <span class="map-arrow" aria-hidden="true">→</span>
+          <article class="org-card org-accent"><b>DSAME</b><span>Dirección de Salud Mental<br />≈40 personas observadas</span></article>
+          <span class="map-arrow" aria-hidden="true">↔</span>
+          <article class="org-card org-territory"><b>Territorio</b><span>Regiones, redes y establecimientos</span></article>
+        </div>
+
+        <div class="mission-grid">
+          <article><span>01</span><h3>Conducir</h3><p>Políticas e intervenciones estratégicas.</p></article>
+          <article class="featured"><span>02</span><h3>Monitorear</h3><p>Desempeño en distintos niveles de gobierno.</p></article>
+          <article><span>03</span><h3>Mejorar</h3><p>Intervenciones y asistencia técnica territorial.</p></article>
+        </div>
+        <p class="evidence-tag"><b>Verificado:</b> funciones en el ROF del MINSA. <b>Observado:</b> tamaño aproximado durante la rotación.</p>
+      </section>
+
+      <section class="slide" id="slide-3" data-title="Lo que observé" tabindex="-1">
+        <div class="slide-heading compact">
+          <p class="eyebrow">Diagnóstico de situación actual</p>
+          <h2>Lo que observé durante mi rotación</h2>
+          <p class="statement">“El Excel llegaba; cada jefatura tenía que volver a convertirlo en información utilizable.”</p>
+        </div>
+
+        <ol class="process" aria-label="Flujo actual del dato">
+          <li><span>1</span><b>Atención</b><small>Registro en un establecimiento</small></li>
+          <li><span>2</span><b>HIS</b><small>Sistema nacional de información en salud</small></li>
+          <li><span>3</span><b>Archivo mensual</b><small>La unidad proveedora entrega Excel</small></li>
+          <li class="bottleneck"><span>4</span><b>8–10 estrategias</b><small>Cada jefatura limpia y analiza</small></li>
+          <li><span>5</span><b>Dirección</b><small>Recibe reportes difíciles de comparar</small></li>
+        </ol>
+
+        <div class="metric-grid">
+          <article><strong>1–2 días</strong><span>para recibir el archivo</span></article>
+          <article class="danger"><strong>32–60 h</strong><span>de limpieza manual al mes</span></article>
+          <article><strong>0</strong><span>analistas dedicados observados</span></article>
+          <article class="warning"><strong>Mensual</strong><span>antes de volver a analizar</span></article>
+        </div>
+        <p class="evidence-tag"><b>Observado:</b> cifras aproximadas; no constituyen una auditoría institucional.</p>
+      </section>
+
+      <section class="slide" id="slide-4" data-title="El caso de depresión" tabindex="-1">
+        <div class="slide-heading compact">
+          <p class="eyebrow">Prueba de valor y corrección</p>
+          <h2>El caso de depresión mostró por qué el tiempo importa</h2>
+          <p>Indicador: personas con diagnóstico de depresión que reciben el paquete terapéutico en un Centro de Salud Mental Comunitaria. <b>Mayor es mejor.</b></p>
+        </div>
+
+        <div class="evidence-layout">
+          <div class="bar-chart" role="img" aria-label="Avance y meta regional del indicador de depresión en Loreto, Lima, Ucayali y Huancavelica">
+            <div class="chart-legend"><span class="actual-key">Avance 2026</span><span class="target-key">Meta</span></div>
+            <article>
+              <b>Loreto</b>
+              <div class="bars"><span class="actual" style="--value:6.1%"><i>6.1%</i></span><span class="target" style="--value:19.8%"><i>19.8%</i></span></div>
+            </article>
+            <article>
+              <b>Lima</b>
+              <div class="bars"><span class="actual" style="--value:37.9%"><i>37.9%</i></span><span class="target" style="--value:46.9%"><i>46.9%</i></span></div>
+            </article>
+            <article>
+              <b>Ucayali</b>
+              <div class="bars"><span class="actual" style="--value:78.4%"><i>78.4%</i></span><span class="target" style="--value:71.6%"><i>71.6%</i></span></div>
+            </article>
+            <article>
+              <b>Huancavelica</b>
+              <div class="bars"><span class="actual" style="--value:83.7%"><i>83.7%</i></span><span class="target" style="--value:60%"><i>60.0%</i></span></div>
+            </article>
+          </div>
+
+          <aside class="evidence-cards">
+            <article><strong>42.0%</strong><span>avance nacional observado, enero–mayo 2026</span></article>
+            <article class="warning"><strong>46.5%</strong><span>meta oficial usada en el análisis</span></article>
+            <article class="accent"><strong>45.7%</strong><span>ARIMAX 2027 ajustado por sesgo</span></article>
+            <article class="correction"><b>Corrección honesta</b><span>La primera proyección (51–65%) sobreestimó. Con datos 2026 se recalibró el modelo.</span></article>
+          </aside>
+        </div>
+        <p class="evidence-tag"><b>Verificado:</b> serie local y PP 0131. No se documentó que el análisis cambiara oficialmente la meta.</p>
+      </section>
+
+      <section class="slide" id="slide-5" data-title="El problema era el sistema" tabindex="-1">
+        <div class="slide-heading compact">
+          <p class="eyebrow">Lectura desde Management 3.0</p>
+          <h2>El problema era el sistema, no la falta de esfuerzo</h2>
+        </div>
+
+        <div class="system-layout">
+          <article class="system-problem">
+            <small>Diseño observado</small>
+            <strong>Acceso centralizado</strong><i>↓</i>
+            <strong>Limpieza distribuida y repetida</strong><i>↓</i>
+            <strong>Decisión re-centralizada</strong>
+            <p>Más trabajo para preparar el dato; menos tiempo para interpretarlo y actuar.</p>
+          </article>
+
+          <div class="principle-stack">
+            <article><span>Gestionar el sistema</span><p>Estandarizar una sola vez y eliminar reproceso, en lugar de exigir más velocidad individual.</p></article>
+            <article><span>Alinear restricciones</span><p>Acordar definiciones, permisos, metas y tiempos de entrega.</p></article>
+            <article class="green"><span>Empoderar con límites</span><p>DSAME fija propósito y estándares; la región decide la respuesta local.</p></article>
+            <aside><b>Tradeoff:</b> más estándar central, pero más autonomía para actuar localmente.</aside>
+          </div>
+        </div>
+        <p class="evidence-tag"><b>Propuesto:</b> interpretación del flujo observado usando conceptos de las sesiones 2 y 3.</p>
+      </section>
+
+      <section class="slide" id="slide-6" data-title="De alerta a decisión" tabindex="-1">
+        <div class="slide-heading compact">
+          <p class="eyebrow">Ejemplo operativo propuesto · Loreto</p>
+          <h2>Así cambiaría una alerta una decisión</h2>
+          <p>No ocurrió durante la rotación; el escenario usa el avance observado de Loreto: <b>6.1% frente a una meta de 19.8%</b>.</p>
+        </div>
+
+        <div class="alert-layout">
+          <article class="alert-card">
+            <small>Alerta de Loreto</small>
+            <strong>−13.7</strong><span>puntos porcentuales de brecha</span>
+          </article>
+          <ol class="decision-loop">
+            <li><span>1</span><div><b>Validar</b><p>La jefatura revisa calidad del dato con el referente regional.</p></div></li>
+            <li><span>2</span><div><b>Entender</b><p>Se distingue registro, acceso, continuidad o capacidad local.</p></div></li>
+            <li><span>3</span><div><b>Acordar</b><p>Se define asistencia técnica o acción, responsable y fecha.</p></div></li>
+            <li><span>4</span><div><b>Aprender</b><p>Se sigue el resultado y se compara con una región referente.</p></div></li>
+          </ol>
+        </div>
+
+        <div class="impact-strip"><b>Impacto esperado</b><span>Menos tiempo discutiendo el archivo y más tiempo corrigiendo barreras para iniciar y sostener tratamiento.</span></div>
+        <p class="evidence-tag"><b>Propuesto:</b> una alerta solo tiene valor si termina en una decisión registrada.</p>
+      </section>
+
+      <section class="slide" id="slide-7" data-title="Derechos de decisión" tabindex="-1">
+        <div class="slide-heading compact">
+          <p class="eyebrow">Empoderamiento con límites</p>
+          <h2>Qué decide DSAME y qué decide la región</h2>
+          <p>La autonomía local funciona si el propósito, los datos y los límites no negociables están claros.</p>
+        </div>
+
+        <div class="decision-table" role="table" aria-label="Derechos de decisión de DSAME y las regiones">
+          <div class="table-row table-header" role="row"><b role="columnheader">Decisión</b><b role="columnheader">Directora / jefatura DSAME</b><b role="columnheader">Referente regional / red</b></div>
+          <div class="table-row" role="row"><span role="cell">Indicadores, metas y alertas</span><span role="cell">Decide tras consultar</span><span role="cell">Aporta contexto y restricciones</span></div>
+          <div class="table-row" role="row"><span role="cell">Validación de una alerta</span><span role="cell">Acuerda evidencia suficiente</span><span role="cell">Acuerda y explica contexto</span></div>
+          <div class="table-row featured-row" role="row"><span role="cell">Acción correctiva local</span><span role="cell">Define límites y ofrece apoyo</span><span role="cell"><b>Decide, ejecuta y reporta</b></span></div>
+          <div class="table-row" role="row"><span role="cell">Privacidad y calidad mínima</span><span role="cell">Define y audita</span><span role="cell">Cumple; no es delegable</span></div>
+        </div>
+        <div class="ranking-strip"><b>Ranking para aprender, no sancionar</b><span>50% logro + 30% mejora + 20% calidad/oportunidad. Prioriza apoyo y casos de estudio.</span></div>
+      </section>
+
+      <section class="slide" id="slide-8" data-title="Piloto de 12 semanas" tabindex="-1">
+        <div class="slide-heading compact">
+          <p class="eyebrow">Propuesta y resultado esperado</p>
+          <h2>Piloto de 12 semanas: depresión y alcohol</h2>
+          <p>Indicadores existentes, necesidades operativas distintas. Tras el primer corte: una región crítica y una de alto desempeño.</p>
+        </div>
+
+        <ol class="pilot-timeline">
+          <li><small>Semanas 1–2</small><span></span><b>Acordar</b><p>Diccionario, fuente, permisos, responsables y cadencia.</p></li>
+          <li><small>Semanas 3–8</small><span></span><b>Construir y probar</b><p>Tabla maestra, tablero y dos regiones contrastantes.</p></li>
+          <li><small>Semanas 9–12</small><span></span><b>Actuar y evaluar</b><p>Alertas, asistencia técnica, seguimiento y aprendizaje.</p></li>
+        </ol>
+
+        <div class="metric-grid pilot-metrics">
+          <article class="success"><strong>&lt;8 h</strong><span>limpieza mensual total</span></article>
+          <article class="accent"><strong>&lt;24 h</strong><span>tablero tras recibir archivo</span></article>
+          <article class="warning"><strong>100%</strong><span>alertas rojas con dueño y fecha</span></article>
+          <article><strong>2 casos</strong><span>una región prioritaria y una referente</span></article>
+        </div>
+
+        <div class="decision-request"><b>Decisión solicitada</b><span>Aprobar el piloto, nombrar un responsable y revisar resultados al final de la semana 12.</span></div>
+      </section>
+
+      <section class="slide slide-annex" id="slide-9" data-title="Arquitectura y gobernanza" tabindex="-1">
+        <div class="slide-heading compact">
+          <p class="eyebrow">Anexo · implementación</p>
+          <h2>Arquitectura transicional y gobernanza</h2>
+          <p>La tecnología sirve al circuito de gestión; no reemplaza el HIS ni duplica el portal público del MINSA.</p>
+        </div>
+
+        <div class="architecture-layout">
+          <ol class="architecture-stack">
+            <li><span>1</span><b>Recepción</b><p>Archivo oficial en carpeta controlada.</p></li>
+            <li><span>2</span><b>Estandarización</b><p>Power Query valida, limpia y acumula.</p></li>
+            <li><span>3</span><b>Visualización</b><p>Power BI muestra metas, tendencias y alertas.</p></li>
+            <li class="green"><span>4</span><b>Gestión</b><p>Bitácora registra acción, dueño, fecha y resultado.</p></li>
+          </ol>
+          <aside class="governance-card">
+            <h3>Gobernanza mínima</h3>
+            <dl>
+              <div><dt>Sponsor</dt><dd>Dirección DSAME</dd></div>
+              <div><dt>Responsable operativo</dt><dd>Monitoreo + respaldo</dd></div>
+              <div><dt>Dueños funcionales</dt><dd>Jefaturas de depresión y alcohol</dd></div>
+              <div><dt>Socio técnico</dt><dd>Unidad proveedora de datos</dd></div>
+            </dl>
+          </aside>
+        </div>
+        <div class="privacy-strip"><b>Acceso por niveles</b><span>Indicadores agregados ampliamente visibles; acciones con permisos; datos personales restringidos. Complementa REUNIS/Observatorio.</span></div>
+      </section>
+
+      <section class="slide slide-annex" id="slide-10" data-title="Liderazgo ante resistencias" tabindex="-1">
+        <div class="slide-heading compact">
+          <p class="eyebrow">Anexo · adopción</p>
+          <h2>Liderazgo ante las resistencias</h2>
+          <p>Resistirse puede señalar riesgos reales. El liderazgo debe escuchar, fijar límites y ajustar el despliegue.</p>
+        </div>
+
+        <div class="resistance-grid">
+          <article><h3>Unidad de datos</h3><p><b>Preocupación:</b> más carga, exposición o responsabilidad por errores.</p><p><b>Respuesta:</b> co-diseñar y acotar el piloto.</p><small>Rapidez ↔ control</small></article>
+          <article><h3>Jefaturas</h3><p><b>Preocupación:</b> pérdida de autonomía y contexto técnico.</p><p><b>Respuesta:</b> construir juntas el diccionario.</p><small>Estándar ↔ matiz</small></article>
+          <article><h3>Equipos regionales</h3><p><b>Preocupación:</b> alerta o ranking vivido como sanción desde Lima.</p><p><b>Respuesta:</b> usarlo para apoyo y aprendizaje.</p><small>Comparabilidad ↔ seguridad</small></article>
+        </div>
+
+        <div class="style-notes">
+          <span>Visionario + democrático</span><span>Democrático + tutorial</span><span>Afiliativo + tutorial</span>
+        </div>
+        <div class="nonnegotiable"><b>Límites no negociables</b><span>Privacidad, calidad mínima, trazabilidad y responsabilidad pública.</span></div>
+      </section>
+
+      <section class="slide slide-annex" id="slide-11" data-title="Glosario e indicadores" tabindex="-1">
+        <div class="slide-heading compact">
+          <p class="eyebrow">Anexo · lectura rápida</p>
+          <h2>Glosario e indicadores del piloto</h2>
+        </div>
+
+        <div class="glossary-grid">
+          <article><b>MINSA</b><span>Ministerio de Salud del Perú</span></article>
+          <article><b>DGIESP</b><span>Dirección General de Intervenciones Estratégicas en Salud Pública</span></article>
+          <article><b>DSAME</b><span>Dirección de Salud Mental</span></article>
+          <article><b>HIS</b><span>Sistema donde se registran atenciones de salud</span></article>
+          <article><b>CSMC</b><span>Centro de Salud Mental Comunitaria</span></article>
+          <article><b>PP 0131</b><span>Programa presupuestal orientado a resultados para salud mental</span></article>
+        </div>
+
+        <div class="indicator-list">
+          <h3>Indicadores de referencia para acordar en semanas 1–2</h3>
+          <article><span>1</span><b>Detección e inicio</b><p>Personas detectadas con depresión, ansiedad o conducta suicida que reciben diagnóstico e inician tratamiento.</p></article>
+          <article><span>2</span><b>Paquete para depresión</b><p>Personas con diagnóstico de depresión que reciben el paquete mínimo correspondiente.</p></article>
+          <article><span>3</span><b>Paquete para alcohol/tabaco</b><p>Personas con consumo perjudicial o dependencia que reciben el paquete mínimo correspondiente.</p></article>
+        </div>
+        <p class="evidence-tag"><b>Por acordar:</b> numerador, denominador, fuente, periodicidad y reglas de calidad.</p>
+      </section>
+    </main>
+
+    <nav class="deck-controls" aria-label="Navegación de diapositivas">
+      <button id="previousButton" type="button" aria-label="Diapositiva anterior">←</button>
+      <span id="slideCounter" aria-live="polite">1 / 11</span>
+      <button id="nextButton" type="button" aria-label="Diapositiva siguiente">→</button>
+    </nav>
+
+    <dialog class="modal" id="overviewDialog" aria-labelledby="overviewTitle">
+      <div class="modal-header"><div><p class="eyebrow">Navegación</p><h2 id="overviewTitle">Vista general</h2></div><button type="button" data-close="overviewDialog" aria-label="Cerrar">×</button></div>
+      <ol class="overview-list" id="overviewList"></ol>
+    </dialog>
+
+    <dialog class="modal" id="sourcesDialog" aria-labelledby="sourcesTitle">
+      <div class="modal-header"><div><p class="eyebrow">Trazabilidad</p><h2 id="sourcesTitle">Fuentes de la diapositiva</h2></div><button type="button" data-close="sourcesDialog" aria-label="Cerrar">×</button></div>
+      <p id="sourcesSlideTitle" class="modal-intro"></p>
+      <ul class="source-list" id="sourceList"></ul>
+    </dialog>
+
+    <noscript><p class="noscript">La presentación funciona sin JavaScript mediante desplazamiento vertical; actívalo para usar los controles y la vista general.</p></noscript>
+    <script src="app.js" defer></script>
+  </body>
+</html>
